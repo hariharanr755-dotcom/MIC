@@ -1,0 +1,6 @@
+import { createClient } from "@supabase/supabase-js";
+
+const supabaseUrl = "sb_publishable_dlGkp2EjiWl_epyBgOO0dQ_UmNWw5T6";
+const supabaseKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inpla25pYmZkbHpqY25ubHN3bGhxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzczNjk3ODYsImV4cCI6MjA5Mjk0NTc4Nn0.IBfCfI5-zQMu0hRvzv-43Y3CdO7__168ByrNUoKBlTg";
+
+export const supabase = createClient(supabaseUrl, supabaseKey);
